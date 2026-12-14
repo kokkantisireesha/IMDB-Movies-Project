@@ -1,4 +1,4 @@
-# IMDb Movies Database Analysis (MySQL)
+# IMDB Movies Database Analysis (MySQL)
 
 This project explores and analyzes an IMDb movies and directors relational database (`project_movie_database`) using **MySQL**. It covers fundamental to intermediate SQL querying techniques including filtering, aggregations, sorting, subqueries, and table joins.
 
